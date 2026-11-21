@@ -4,14 +4,9 @@
 
 Encrypt documents, photos, videos, archives and even ISO images, with support for individual files up to 16 GiB. Keep the processing on your computer and the source file intact. Use it independently or open it from the Office start screen.
 
-
-
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-
-## See the current Windows interface
-
-Actual native Windows application captures from the runtime prepared for Office 0.4.56 and Encryptor 0.1.10. Document contents are synthetic examples. Light and dark views are shown; explanatory diagrams below are separate.
+## Explore the workspace
 
 ![Belge Secure Encryptor, light interface](docs/images/encryptor-windows.jpg)
 
@@ -25,8 +20,6 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 </details>
 
 ### The installer design
-
-Non-installing native previews matching the current installer design. These captures show the welcome screen; no installation was performed for these images.
 
 ![encryptor installer design, light](docs/images/installer-encryptor-light.jpg)
 
@@ -71,7 +64,7 @@ Office includes Encryptor as a required component; the standalone Encryptor inst
 
 ## Before you rely on it
 
-Current prepared Windows packages: **Office 0.4.56** and **Encryptor 0.1.10**, using the shared **Bsecure 0.2.3** engine. These are development builds; review important imported documents and exported results. Installers are distributed separately. This repository currently contains product information and images, not application source or installer downloads.
+Review important imported documents and exported results before sharing them. Installers are distributed separately.
 
 <details>
 <summary>Scope, protection and compatibility</summary>
