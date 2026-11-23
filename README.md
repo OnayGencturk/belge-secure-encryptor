@@ -8,6 +8,8 @@ Encrypt documents, photos, videos, archives and even ISO images, with support fo
 
 ## Explore the workspace
 
+Part of the Belge Secure family. [Explore the shared Office workspace and its working views](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/WORKSPACE-VIEWS.md).
+
 ![Belge Secure Encryptor, light interface](docs/images/encryptor-windows.jpg)
 
 The independent Encryptor, ready to encrypt or decrypt a file.
