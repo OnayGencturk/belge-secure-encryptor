@@ -1,6 +1,6 @@
 # Belge Secure Encryptor
 
-**Protect more than Office documents.**
+**Protect your documents, photos and other files with Bsecure encryption.**
 
 Encrypt documents, photos, videos, archives and even ISO images, with support for individual files up to 16 GiB. Keep the processing on your computer and the source file intact. Use it independently or open it from the Office start screen.
 
@@ -21,14 +21,14 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 
 </details>
 
-### The installer design
+### Choose your installation
 
-![encryptor installer design, light](docs/images/installer-encryptor-light.jpg)
+![Encryptor setup, light](docs/images/installer-encryptor-light.jpg)
 
 <details>
 <summary>Encryptor installer: dark interface</summary>
 
-![encryptor installer design, dark](docs/images/installer-encryptor-dark.jpg)
+![Encryptor setup, dark](docs/images/installer-encryptor-dark.jpg)
 
 </details>
 
@@ -58,11 +58,28 @@ The reverse workflow is available too: protect a supported document with Encrypt
 
 Choose Encryptor when you want the same local file protection beyond the Office document formats, or when someone only needs to decrypt a shared file. No Belge account or complete Office installation is required for this standalone task.
 
+## A familiar setup, a focused daily tool.
+
+The graphical setup introduces the Office family and lets you review language, appearance and installation choices before starting. Office includes Encryptor infrastructure; the independent setup remains available without the Office editors.
+
+In the application, choose or drop a file, select Encrypt or Decrypt and follow progress. Decryption preserves the original file type. Settings are grouped into General, Work and security, About and License, with language, appearance, project and voluntary-support links together. There is no Library account requirement for this local file-protection task.
+
+[Settings and appearance](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SETTINGS.md).
+
 ## Part of the Belge Secure family
 
 Use Belge Secure Encryptor on its own or alongside the [Office workspace](https://github.com/OnayGencturk/belge-secure-office). Encryptor opens as a separate utility.
 
 Office includes Encryptor as a required component; the standalone Encryptor installer is also available without the Office editors. When both are installed for the same Windows user, they use one shared Bsecure engine. Compatible engine updates serve both applications, and uninstalling one keeps the engine while another installed application still needs it.
+
+![Encryptor settings in the light appearance](docs/images/encryptor-settings-light.jpg)
+
+<details>
+<summary>Settings in the dark appearance</summary>
+
+![Encryptor settings in the dark appearance](docs/images/encryptor-settings-dark.jpg)
+
+</details>
 
 ## Before you rely on it
 
@@ -85,7 +102,7 @@ The current interface processes one file at a time, not a folder tree. An existi
 
 ### Is this the same limit as editing in Office?
 
-No. Standalone encryption admits files up to 16 GiB. Office’s Bsecure document-saving workflow has its own 150 MiB plaintext-document limit. The stated maximum is an enforced limit, not a full-size performance-benchmark claim.
+No. Standalone encryption admits files up to 16 GiB. Office’s Bsecure document-saving workflow has its own 150 MiB plaintext-document limit. Processing time depends on file size and available hardware.
 
 ### Is this an independent security-audit claim?
 
