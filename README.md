@@ -46,6 +46,8 @@ Bsecure stores encrypted file content. Opening the container as text, or renamin
 
 Password and content validation must succeed before the operation is reported as successful. The source is kept, the result is separate, and an existing output file is not overwritten.
 
+Choose a Bsecure password from **12 to 1,024 characters**. To restore the original file format, open the `.bsecure` file in Encryptor and enter the same password.
+
 ## The same format, with or without Office.
 
 A recipient can decrypt a Bsecure copy prepared in Office using the independent Encryptor. The restored file keeps its original type and can be opened in the appropriate application.
