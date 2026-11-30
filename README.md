@@ -6,6 +6,8 @@ Encrypt documents, photos, videos, archives and even ISO images, with support fo
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
+[Open the illustrated Encryptor guide](docs/STEP-BY-STEP.md) to encrypt a file and recover a separate copy. Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
+
 ## Explore the workspace
 
 Part of the Belge Secure family. [Explore the shared Office workspace and its working views](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/WORKSPACE-VIEWS.md).
@@ -82,6 +84,12 @@ Office includes Encryptor as a required component; the standalone Encryptor inst
 ![Encryptor settings in the dark appearance](docs/images/encryptor-settings-dark.jpg)
 
 </details>
+
+## What Encryptor protects
+
+Encryptor processes individual files locally. Bsecure uses the shared Office engine with Scrypt and AES-256-GCM with STREAM to encrypt and authenticate file contents. Decryption checks integrity before publishing the recovered copy. A wrong password, altered content or an incomplete file fails verification. Encryptor preserves the source and uses a separate output path. Keep the password and an independent backup for recovery. Some format metadata remains visible.
+
+[How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
 
 ## Before you rely on it
 
