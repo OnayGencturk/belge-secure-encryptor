@@ -6,7 +6,7 @@ Encrypt documents, photos, videos, archives and even ISO images, with support fo
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-[Open the illustrated Encryptor guide](docs/STEP-BY-STEP.md) to encrypt a file and recover a separate copy. Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
+[Open the illustrated Encryptor guide](docs/STEP-BY-STEP.md) to encrypt and recover a file with a password or a key file. Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
 
 ## Explore the workspace
 
@@ -44,11 +44,13 @@ The current limit is 16 GiB per individual file, about 17.2 GB. The same Bsecure
 
 ## The content is encrypted.
 
-Bsecure stores encrypted file content. Opening the container as text, or renaming its extension, does not turn it into the original document. The correct password is required to decrypt it.
+Bsecure stores encrypted file content. Opening the container as text, or renaming its extension, does not turn it into the original document. To decrypt it, use the same password or key file you used to encrypt it.
 
-Password and content validation must succeed before the operation is reported as successful. The source is kept, the result is separate, and an existing output file is not overwritten.
+Credential and content validation must succeed before the operation is reported as successful. The source is kept, the result is separate, and an existing output file is not overwritten.
 
 Choose a Bsecure password from **12 to 1,024 characters**. To restore the original file format, open the `.bsecure` file in Encryptor and enter the same password.
+
+In builds that offer the key-file option, Encryptor can generate a **cryptographically random 1,024-character `.txt` key**. Select the same key file to open the `.bsecure` file. Keep the `.txt` key in a secure location separate from the `.bsecure` file.
 
 ## The same format, with or without Office.
 
@@ -87,7 +89,7 @@ Office includes Encryptor as a required component; the standalone Encryptor inst
 
 ## What Encryptor protects
 
-Encryptor processes individual files locally. Bsecure uses the shared Office engine with Scrypt and AES-256-GCM with STREAM to encrypt and authenticate file contents. Decryption checks integrity before publishing the recovered copy. A wrong password, altered content or an incomplete file fails verification. Encryptor preserves the source and uses a separate output path. Keep the password and an independent backup for recovery. Some format metadata remains visible.
+Encryptor processes individual files locally. Bsecure uses the shared Office engine with Scrypt and AES-256-GCM with STREAM to encrypt and authenticate file contents. Decryption checks integrity before publishing the recovered copy. A wrong password or key file, altered content or an incomplete file fails verification. Encryptor preserves the source and uses a separate output path. Keep the password or key file available for recovery, and keep an independent backup. Some format metadata remains visible.
 
 [How protection works across the Belge Secure family](https://github.com/OnayGencturk/belge-secure-office/blob/main/docs/SECURITY-AND-PRIVACY.md).
 
@@ -102,9 +104,9 @@ Review important imported documents and exported results before sharing them. In
 
 The shared Bsecure engine derives a key with Scrypt and uses AES-256-GCM with STREAM to encrypt and authenticate segments. Fresh random values are generated for each encryption; the password itself is not stored in the header.
 
-### What happens if the password is lost or the file changes?
+### What happens if the password or key file is lost, or the encrypted file changes?
 
-There is no password recovery. Incorrect passwords, altered content or truncation are rejected. Keep a strong password and a separate backup. Some format metadata, such as type and length, remains visible.
+Lost passwords and key files cannot be recovered by Encryptor. Incorrect passwords or key files, altered content and truncation are rejected. Keep an independent backup. Some format metadata, such as type and length, remains visible.
 
 ### Are folders supported?
 
