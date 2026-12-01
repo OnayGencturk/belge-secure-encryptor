@@ -52,6 +52,10 @@ Choose a Bsecure password from **12 to 1,024 characters**. To restore the origin
 
 In builds that offer the key-file option, Encryptor can generate a **cryptographically random 1,024-character `.txt` key**. Select the same key file to open the `.bsecure` file. Keep the `.txt` key in a secure location separate from the `.bsecure` file.
 
+**If you lose the `.txt` key and every copy, Encryptor cannot open the `.bsecure` file.** Keep an unchanged backup on an encrypted external drive with restricted access, separate from the `.bsecure` file.
+
+Key loss and backup steps in [English](docs/STEP-BY-STEP.md#lost-keys-and-secure-backups) · [Türkçe](docs/STEP-BY-STEP.md#anahtar-kayb%C4%B1-ve-g%C3%BCvenli-yedekleme) · [Français](docs/STEP-BY-STEP.md#perte-de-cl%C3%A9-et-sauvegarde-s%C3%A9curis%C3%A9e) · [Nederlands (BE)](docs/STEP-BY-STEP.md#sleutelverlies-en-veilige-back-up) · [Deutsch](docs/STEP-BY-STEP.md#schl%C3%BCsselverlust-und-sichere-backups).
+
 ## The same format, with or without Office.
 
 A recipient can decrypt a Bsecure copy prepared in Office using the independent Encryptor. The restored file keeps its original type and can be opened in the appropriate application.
