@@ -64,6 +64,14 @@ Choose an output location. Open the file shown in the result in its original for
 
 ![Encryptor shows the name of the recovered file in its original format.](images/step-by-step/en-key-restored.webp)
 
+#### Lost keys and secure backups
+
+If the original `.txt` key is lost and you have no copy, you cannot open the `.bsecure` file encrypted with it. Encryptor cannot recover a lost key. A newly generated key cannot open the existing file.
+
+1. Back up the `.txt` key without changing its contents.
+2. Keep the copy separate from the `.bsecure` file on an encrypted external drive with restricted access.
+3. Verify the backup by opening the `.bsecure` file in Encryptor with the backed-up `.txt` key.
+
 <a name="tr"></a>
 
 ## Türkçe
@@ -125,6 +133,14 @@ Kaynak dosyayı seçin. Şifreleme modunda 1.024 karakterlik anahtar dosyası ol
 Çıktıyı kaydedeceğiniz konumu seçin. Sonuçta gösterilen dosyayı özgün biçiminde açın.
 
 ![Encryptor, özgün biçimine geri açılan dosyanın adını gösteriyor.](images/step-by-step/tr-key-restored.webp)
+
+#### Anahtar kaybı ve güvenli yedekleme
+
+Özgün `.txt` anahtarı kaybolursa ve bir kopyası yoksa, o anahtarla şifrelenen `.bsecure` dosyası açılamaz. Encryptor kayıp anahtarı geri getiremez. Yeni bir anahtar mevcut dosyayı açmaz.
+
+1. `.txt` anahtarını içeriğini değiştirmeden yedekleyin.
+2. Kopyayı `.bsecure` dosyasından ayrı, erişimi kısıtlı şifreli bir harici sürücüde saklayın.
+3. Yedeği doğrulamak için Encryptor’da `.bsecure` dosyasını yedek `.txt` anahtarını seçerek açın.
 
 <a name="fr"></a>
 
@@ -188,6 +204,14 @@ Choisissez l’emplacement de sortie. Ouvrez le fichier indiqué dans le résult
 
 ![Encryptor affiche le nom du fichier récupéré dans son format d’origine.](images/step-by-step/fr-key-restored.webp)
 
+#### Perte de clé et sauvegarde sécurisée
+
+Si la clé `.txt` d’origine est perdue et que vous n’en avez aucune copie, le fichier `.bsecure` chiffré avec cette clé ne peut plus être ouvert. Encryptor ne peut pas récupérer une clé perdue. Une nouvelle clé ne permet pas d’ouvrir le fichier existant.
+
+1. Sauvegardez la clé `.txt` sans en modifier le contenu.
+2. Conservez la copie séparément du fichier `.bsecure`, sur un disque externe chiffré à accès restreint.
+3. Vérifiez la sauvegarde en ouvrant le fichier `.bsecure` dans Encryptor avec la copie de la clé `.txt`.
+
 <a name="nl-be"></a>
 
 ## Nederlands (BE)
@@ -250,6 +274,14 @@ Kies waar u de uitvoer bewaart. Open het bestand dat in het resultaat wordt weer
 
 ![Encryptor toont de naam van het ontsleutelde bestand in de oorspronkelijke indeling.](images/step-by-step/nl-BE-key-restored.webp)
 
+#### Sleutelverlies en veilige back-up
+
+Als de oorspronkelijke `.txt`-sleutel verloren gaat en u geen kopie hebt, kunt u het ermee versleutelde `.bsecure`-bestand niet openen. Encryptor kan een verloren sleutel niet herstellen. Met een nieuwe sleutel kunt u het bestaande bestand niet openen.
+
+1. Maak een back-up van de `.txt`-sleutel zonder de inhoud te wijzigen.
+2. Bewaar de kopie apart van het `.bsecure`-bestand op een versleutelde externe schijf met beperkte toegang.
+3. Controleer de back-up door het `.bsecure`-bestand in Encryptor te openen met de bewaarde `.txt`-sleutel.
+
 <a name="de"></a>
 
 ## Deutsch
@@ -311,3 +343,11 @@ Wählen Sie die `.bsecure`-Datei und die Option zum Öffnen mit einer Schlüssel
 Wählen Sie den Ausgabeordner. Öffnen Sie die im Ergebnis angezeigte Datei in ihrem Originalformat.
 
 ![Encryptor zeigt den Namen der entschlüsselten Datei im Originalformat an.](images/step-by-step/de-key-restored.webp)
+
+#### Schlüsselverlust und sichere Backups
+
+Wenn der ursprüngliche `.txt`-Schlüssel verloren geht und keine Kopie vorhanden ist, lässt sich die damit verschlüsselte `.bsecure`-Datei nicht mehr öffnen. Encryptor kann einen verlorenen Schlüssel nicht wiederherstellen. Ein neu erzeugter Schlüssel öffnet die vorhandene Datei nicht.
+
+1. Sichern Sie den `.txt`-Schlüssel, ohne seinen Inhalt zu verändern.
+2. Bewahren Sie die Kopie getrennt von der `.bsecure`-Datei auf einem verschlüsselten externen Laufwerk mit beschränktem Zugriff auf.
+3. Prüfen Sie die Sicherung, indem Sie die `.bsecure`-Datei in Encryptor mit der gesicherten `.txt`-Datei öffnen.
