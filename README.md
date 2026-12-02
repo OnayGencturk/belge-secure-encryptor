@@ -4,9 +4,9 @@
 
 Encrypt documents, photos, videos, archives and even ISO images, with support for individual files up to 16 GiB. Keep the processing on your computer and the source file intact. Use it independently or open it from the Office start screen.
 
-> **Development preview â€” not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
+> **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-[Open the illustrated Encryptor guide](docs/STEP-BY-STEP.md) to encrypt and recover a file with a password or a key file. Available in English, TÃ¼rkÃ§e, FranÃ§ais, Nederlands (BE) and Deutsch.
+[Open the illustrated Encryptor guide](docs/STEP-BY-STEP.md) to encrypt and recover a file with a password or a key file. Available in English, Türkçe, Français, Nederlands (BE) and Deutsch.
 
 ## Explore the workspace
 
@@ -25,7 +25,7 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 
 ### Choose your installation
 
-[Windows installation and upgrade guide](docs/INSTALLATION.md) Â· English, TÃ¼rkÃ§e, FranÃ§ais, Nederlands (BE), Deutsch.
+[Windows installation and upgrade guide](docs/INSTALLATION.md) · English, Türkçe, Français, Nederlands (BE), Deutsch.
 
 Use the complete release ZIP once the public beta is available. The included setup EXE and its `payloads` folder belong together. The guide covers the SHA-256 check, first installation and upgrades.
 
@@ -58,7 +58,7 @@ In builds that offer the key-file option, Encryptor can generate a **cryptograph
 
 **If you lose the `.txt` key and every copy, Encryptor cannot open the `.bsecure` file.** Keep an unchanged backup on an encrypted external drive with restricted access, separate from the `.bsecure` file.
 
-Key loss and backup steps in [English](docs/STEP-BY-STEP.md#lost-keys-and-secure-backups) Â· [TÃ¼rkÃ§e](docs/STEP-BY-STEP.md#anahtar-kayb%C4%B1-ve-g%C3%BCvenli-yedekleme) Â· [FranÃ§ais](docs/STEP-BY-STEP.md#perte-de-cl%C3%A9-et-sauvegarde-s%C3%A9curis%C3%A9e) Â· [Nederlands (BE)](docs/STEP-BY-STEP.md#sleutelverlies-en-veilige-back-up) Â· [Deutsch](docs/STEP-BY-STEP.md#schl%C3%BCsselverlust-und-sichere-backups).
+Key loss and backup steps in [English](docs/STEP-BY-STEP.md#lost-keys-and-secure-backups) · [Türkçe](docs/STEP-BY-STEP.md#anahtar-kayb%C4%B1-ve-g%C3%BCvenli-yedekleme) · [Français](docs/STEP-BY-STEP.md#perte-de-cl%C3%A9-et-sauvegarde-s%C3%A9curis%C3%A9e) · [Nederlands (BE)](docs/STEP-BY-STEP.md#sleutelverlies-en-veilige-back-up) · [Deutsch](docs/STEP-BY-STEP.md#schl%C3%BCsselverlust-und-sichere-backups).
 
 ## The same format, with or without Office.
 
@@ -122,11 +122,11 @@ The current interface processes one file at a time, not a folder tree. An existi
 
 ### Is this the same limit as editing in Office?
 
-No. Standalone encryption admits files up to 16 GiB. Officeâ€™s Bsecure document-saving workflow has its own 150 MiB plaintext-document limit. Processing time depends on file size and available hardware.
+No. Standalone encryption admits files up to 16 GiB. Office’s Bsecure document-saving workflow has its own 150 MiB plaintext-document limit. Processing time depends on file size and available hardware.
 
 ### Is this an independent security-audit claim?
 
-No. Functional checks and the use of established cryptographic components do not constitute an independent audit of the application. File encryption does not protect an already-compromised computer or plaintext in an open applicationâ€™s memory.
+No. Functional checks and the use of established cryptographic components do not constitute an independent audit of the application. File encryption does not protect an already-compromised computer or plaintext in an open application’s memory.
 
 </details>
 
