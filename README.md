@@ -1,5 +1,7 @@
 # Belge Secure Encryptor
 
+**Windows x64 · Alpha 1** · [Download the standalone Encryptor (.zip)](https://github.com/OnayGencturk/belge-secure-encryptor/releases/download/v0.1.16-alpha.1/BelgeSecure-Encryptor-Alpha-1-Windows-x64.zip) · [Installation guide](docs/INSTALLATION.md)
+
 **Protect your documents, photos and other files with Bsecure encryption.**
 
 Encrypt documents, photos, videos, archives and even ISO images, with support for individual files up to 16 GiB. Keep the processing on your computer and the source file intact. Use it independently or open it from the Office start screen.
@@ -27,7 +29,7 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 
 [Windows installation and upgrade guide](docs/INSTALLATION.md) · English, Türkçe, Français, Nederlands (BE), Deutsch.
 
-Use the complete Windows x64 **Alpha 1** ZIP once it is available on [GitHub Releases](https://github.com/OnayGencturk/belge-secure-encryptor/releases). The included setup EXE and its `payloads` folder belong together. The guide covers the SHA-256 check, first installation and upgrades.
+Use the complete Windows x64 **Alpha 1** ZIP from the [Alpha 1 release](https://github.com/OnayGencturk/belge-secure-encryptor/releases/tag/v0.1.16-alpha.1). The included setup EXE and its `payloads` folder belong together. The guide covers the SHA-256 check, first installation and upgrades.
 
 ![Encryptor setup, light](docs/images/installer-encryptor-light.jpg)
 
