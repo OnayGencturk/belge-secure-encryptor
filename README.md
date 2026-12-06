@@ -27,7 +27,7 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 
 [Windows installation and upgrade guide](docs/INSTALLATION.md) · English, Türkçe, Français, Nederlands (BE), Deutsch.
 
-Use the complete release ZIP once the public beta is available. The included setup EXE and its `payloads` folder belong together. The guide covers the SHA-256 check, first installation and upgrades.
+Use the complete Windows x64 **Alpha 1** ZIP once it is available on [GitHub Releases](https://github.com/OnayGencturk/belge-secure-encryptor/releases). The included setup EXE and its `payloads` folder belong together. The guide covers the SHA-256 check, first installation and upgrades.
 
 ![Encryptor setup, light](docs/images/installer-encryptor-light.jpg)
 

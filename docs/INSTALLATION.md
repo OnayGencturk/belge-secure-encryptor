@@ -4,7 +4,7 @@
 
 ## English
 
-The standalone Windows x64 beta is not yet available for public download. When it is published, use the ZIP and SHA-256 checksum listed on the [official Releases page](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor is a development preview. Read the [licence and preview terms](../LICENSE) before installing.
+The standalone Windows x64 Alpha 1 preview is not yet available for public download. When it is published, use the ZIP and SHA-256 checksum listed on the [official Releases page](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor is a development preview. Read the [licence and preview terms](../LICENSE) before installing.
 
 1. Use 64-bit Windows 10 or later. Encryptor uses Microsoft Edge WebView2. You can install it without the Office editors or a Belge account.
 2. Before extracting the ZIP, run `Get-FileHash -LiteralPath 'PATH-TO-THE-ZIP' -Algorithm SHA256` in PowerShell and compare the entire result with the SHA-256 published for that exact file. If they differ, download a fresh copy from the official release.
@@ -16,7 +16,7 @@ The standalone Windows x64 beta is not yet available for public download. When i
 
 ## Türkçe
 
-Bağımsız Windows x64 beta paketi henüz genel indirmeye açık değil. Yayımlandığında [resmî Sürümler sayfasındaki](https://github.com/OnayGencturk/belge-secure-encryptor/releases) ZIP’i ve SHA-256 özetini kullanın. Encryptor geliştirme önizlemesidir. Kurulumdan önce [lisans ve önizleme koşullarını](../LICENSE) okuyun.
+Bağımsız Windows x64 Alpha 1 paketi henüz genel indirmeye açık değil. Yayımlandığında [resmî Sürümler sayfasındaki](https://github.com/OnayGencturk/belge-secure-encryptor/releases) ZIP’i ve SHA-256 özetini kullanın. Encryptor geliştirme önizlemesidir. Kurulumdan önce [lisans ve önizleme koşullarını](../LICENSE) okuyun.
 
 1. 64 bit Windows 10 veya üzerini kullanın. Encryptor, Microsoft Edge WebView2 kullanır. Office düzenleyicileri veya Belge hesabı gerekmez.
 2. ZIP’i çıkarmadan önce PowerShell’de `Get-FileHash -LiteralPath 'ZIP-DOSYASININ-YOLU' -Algorithm SHA256` komutunu çalıştırın. Sonucun tamamını o dosya için yayımlanan SHA-256 ile karşılaştırın. Fark varsa resmî sürüm sayfasından yeniden indirin.
@@ -28,7 +28,7 @@ Bağımsız Windows x64 beta paketi henüz genel indirmeye açık değil. Yayım
 
 ## Français
 
-La bêta autonome pour Windows x64 n’est pas encore proposée au téléchargement public. Lors de sa publication, utilisez le ZIP et la somme SHA-256 de la [page officielle des versions](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor est une préversion en développement. Consultez la [licence et les conditions](../LICENSE) avant l’installation.
+La préversion autonome Alpha 1 pour Windows x64 n’est pas encore proposée au téléchargement public. Lors de sa publication, utilisez le ZIP et la somme SHA-256 de la [page officielle des versions](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor est une préversion en développement. Consultez la [licence et les conditions](../LICENSE) avant l’installation.
 
 1. Utilisez Windows 10 ou une version ultérieure en 64 bits. Encryptor s’appuie sur Microsoft Edge WebView2. Les éditeurs Office et un compte Belge sont facultatifs.
 2. Avant d’extraire le ZIP, exécutez `Get-FileHash -LiteralPath 'CHEMIN-DU-ZIP' -Algorithm SHA256` dans PowerShell. Comparez le résultat complet à la somme publiée pour ce fichier. En cas de différence, téléchargez de nouveau le ZIP depuis la page officielle.
@@ -40,7 +40,7 @@ La bêta autonome pour Windows x64 n’est pas encore proposée au téléchargem
 
 ## Nederlands (BE)
 
-De zelfstandige Windows x64-bèta is nog niet openbaar beschikbaar. Gebruik na publicatie het ZIP-bestand en de SHA-256-controlesom op de [officiële releasepagina](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor is een ontwikkelpreview. Lees vóór installatie de [licentie en voorwaarden](../LICENSE).
+De zelfstandige Alpha 1-preview voor Windows x64 is nog niet openbaar beschikbaar. Gebruik na publicatie het ZIP-bestand en de SHA-256-controlesom op de [officiële releasepagina](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor is een ontwikkelpreview. Lees vóór installatie de [licentie en voorwaarden](../LICENSE).
 
 1. Gebruik 64-bits Windows 10 of hoger. Encryptor gebruikt Microsoft Edge WebView2. Office-editors en een Belge-account zijn niet vereist.
 2. Voer vóór het uitpakken `Get-FileHash -LiteralPath 'PAD-NAAR-ZIP' -Algorithm SHA256` uit in PowerShell. Vergelijk het volledige resultaat met de gepubliceerde controlesom voor dat bestand. Download het ZIP-bestand opnieuw van de officiële release als de waarden verschillen.
@@ -52,7 +52,7 @@ De zelfstandige Windows x64-bèta is nog niet openbaar beschikbaar. Gebruik na p
 
 ## Deutsch
 
-Die eigenständige Beta für Windows x64 steht noch nicht öffentlich zum Download bereit. Verwenden Sie nach der Veröffentlichung die ZIP-Datei und die SHA-256-Prüfsumme auf der [offiziellen Release-Seite](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor ist eine Entwicklungsvorschau. Lesen Sie vor der Installation die [Lizenz- und Vorschaubedingungen](../LICENSE).
+Die eigenständige Alpha-1-Vorschau für Windows x64 steht noch nicht öffentlich zum Download bereit. Verwenden Sie nach der Veröffentlichung die ZIP-Datei und die SHA-256-Prüfsumme auf der [offiziellen Release-Seite](https://github.com/OnayGencturk/belge-secure-encryptor/releases). Encryptor ist eine Entwicklungsvorschau. Lesen Sie vor der Installation die [Lizenz- und Vorschaubedingungen](../LICENSE).
 
 1. Verwenden Sie 64-Bit-Windows 10 oder neuer. Encryptor verwendet Microsoft Edge WebView2. Die Office-Editoren und ein Belge-Konto sind nicht erforderlich.
 2. Führen Sie vor dem Entpacken in PowerShell `Get-FileHash -LiteralPath 'PFAD-ZUR-ZIP' -Algorithm SHA256` aus. Vergleichen Sie das vollständige Ergebnis mit der veröffentlichten Prüfsumme für genau diese Datei. Laden Sie bei einer Abweichung die Datei erneut von der offiziellen Release-Seite herunter.
